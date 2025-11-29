@@ -1,54 +1,52 @@
 .slide {
   background-color: #fceae8;
+  border-radius: 10px;
 }
-
 .container {
   margin-bottom: 100px;
 }
-
-.carousel-item {
-  padding: 20px 40px;
+.carousel {
+  padding: 20px 30px;
 }
 .price {
-  color: coral;
+  color: orange;
 }
 .buy-button {
-  background-color: coral;
-  border-radius: 5px;
-  padding: 9px 25px;
-  font-weight: bold;
-  color: aliceblue;
+  padding: 5px 10px;
+  background-color: orange;
   border: none;
+  border-radius: 5px;
+  color: aliceblue;
 }
-
+.cat1 {
+  background-color: brown;
+}
+.cat2 {
+  background-color: blueviolet;
+}
+.cat3 {
+  background-color: chocolate;
+}
 .cat1,
 .cat2,
 .cat3 {
-  padding: 10px 30px;
+  padding: 10px 20px;
   border-radius: 10px;
-}
-
-.cat1 {
-  background-color: blueviolet;
-}
-.cat2 {
-  background-color: blue;
-}
-.cat3 {
-  background-color: orangered;
-}
-.catagoris h1 {
-  color: aliceblue;
 }
 .catagoris img {
   width: 100px;
 }
 .card {
+  box-shadow: 5px 5px 40px gray;
+}
+.card-footer {
   border: none;
-  box-shadow: 5px 5px 10px lightgray;
+  background-color: white;
 }
 #contact {
+  background-color: #fceae8;
   height: 300px;
+  border-radius: 10px;
 }
 h6 {
   color: gray;
