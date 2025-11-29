@@ -1,0 +1,58 @@
+.slide {
+  background-color: #fceae8;
+}
+
+.container {
+  margin-bottom: 100px;
+}
+
+.carousel-item {
+  padding: 20px 40px;
+}
+.price {
+  color: coral;
+}
+.buy-button {
+  background-color: coral;
+  border-radius: 5px;
+  padding: 9px 25px;
+  font-weight: bold;
+  color: aliceblue;
+  border: none;
+}
+
+.cat1,
+.cat2,
+.cat3 {
+  padding: 10px 30px;
+  border-radius: 10px;
+}
+
+.cat1 {
+  background-color: blueviolet;
+}
+.cat2 {
+  background-color: blue;
+}
+.cat3 {
+  background-color: orangered;
+}
+.catagoris h1 {
+  color: aliceblue;
+}
+.catagoris img {
+  width: 100px;
+}
+.card {
+  border: none;
+  box-shadow: 5px 5px 10px lightgray;
+}
+#contact {
+  height: 300px;
+}
+h6 {
+  color: gray;
+}
+footer {
+  text-align: center;
+}
